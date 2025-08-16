@@ -1,0 +1,32 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sivaantam is the newly defined largest number—bigger than Googol, Googolplex, and Graham's number. Learn its meaning, notation, and why Sivaantam stands apart.">
+  <title>Sivaantam – The Biggest Number</title>  <!-- Open Graph Meta -->  <meta property="og:title" content="Sivaantam – The Biggest Number">
+  <meta property="og:description" content="Discover Sivaantam, the newly defined largest number in the universe.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://sivaantam.com">  <!-- JSON-LD Schema -->  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Sivaantam",
+    "url": "https://sivaantam.com",
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": "https://sivaantam.com/search?q={search_term_string}",
+      "query-input": "required name=search_term_string"
+    }
+  }
+  </script>  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #f9fafb; color: #111827; }
+    header { background: #111827; color: white; padding: 2rem; text-align: center; }
+    h1 { margin: 0; font-size: 2.5rem; }
+    main { padding: 2rem; max-width: 900px; margin: auto; }
+    section { margin-bottom: 2rem; }
+    h2 { color: #1f2937; border-bottom: 2px solid #e5e7eb; padding-bottom: 0.5rem; }
+    ul { list-style: disc; margin-left: 1.5rem; }
+    footer { background: #111827; color: white; text-align: center; padding: 1rem; margin-top: 2rem; }
+    table { border-collapse: collapse; width: 100%; margin-top: 1rem; }
+    table, th, td { border: 1px solid #d1d5db; }
+    th, td { padding: 0.75rem;
